@@ -88,7 +88,7 @@ export const about = {
     },
     {
       name: "Louis van Balen",
-      role: "CO-OWNER · PARTNER · LEGAL & CREATIVE",
+      role: "CO-OWNER · MUSIC PRODUCER · PARTNER · LEGAL & CREATIVE",
       avatar: "/images/lan-avatar.jpg",
       bio: [
         "Holds a Ph.D. in International and Commercial Law. Founder of bands from the 1990s, including Denise and the Beastie Girls and Cherish. Program maker and legal advisor for RTL Luxembourg; advisor at Trans Continental Records. Writer and composer of various songs and film music.",
@@ -118,7 +118,7 @@ export const artists: Artist[] = [
   {
     name: "Alexa",
     tag: "",
-    image: "/images/artist-alexa.png",
+    image: "/images/alexa-new.jpg",
     teaser: [
       "Something new…",
       "Something exciting…",

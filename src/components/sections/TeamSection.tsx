@@ -8,7 +8,7 @@ export function TeamSection() {
   return (
     <section className="bg-nearblack px-6 py-[100px] md:px-16 md:py-[120px] xl:px-[160px]">
       <div className="flex w-full items-center justify-center">
-        <div className="flex flex-1 flex-col items-start gap-[35px]">
+        <div className="flex w-full max-w-[1024px] flex-col items-start gap-[35px]">
           {/* Label */}
           <AnimatedSection variant="fade-up">
             <span className="font-[family-name:var(--font-body)] text-[14px] uppercase tracking-[2px] text-gold">
@@ -24,7 +24,7 @@ export function TeamSection() {
           </AnimatedSection>
 
           {/* Owner bios */}
-          <div className="grid w-full grid-cols-1 gap-12">
+          <div className="grid w-full max-w-[1024px] grid-cols-1 gap-12">
             {owners.map((owner, index) => (
               <AnimatedSection
                 key={owner.name}

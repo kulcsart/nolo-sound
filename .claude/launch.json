@@ -5,7 +5,7 @@
       "name": "nolo-sound",
       "runtimeExecutable": "npm",
       "runtimeArgs": ["run", "dev"],
-      "port": 3200,
+      "port": 3201,
       "autoPort": false
     }
   ]
