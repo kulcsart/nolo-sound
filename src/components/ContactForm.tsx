@@ -1,8 +1,13 @@
 "use client";
 
-import { contact } from "@/lib/content";
+import { getContent, type Locale } from "@/lib/content";
 
-export default function ContactForm() {
+type ContactFormProps = {
+  locale?: Locale;
+};
+
+export default function ContactForm({ locale = "en" }: ContactFormProps) {
+  const { contact } = getContent(locale);
   const { formLabels } = contact;
 
   return (

@@ -17,14 +17,14 @@ export function TeamSection({ locale = "en" }: TeamSectionProps) {
           {/* Label */}
           <AnimatedSection variant="fade-up">
             <span className="font-[family-name:var(--font-body)] text-[14px] uppercase tracking-[2px] text-gold">
-              THE TEAM
+              {about.teamLabel}
             </span>
           </AnimatedSection>
 
           {/* Heading */}
           <AnimatedSection variant="fade-up" delay={0.1}>
             <h2 className="font-[family-name:var(--font-heading)] text-[36px] text-sand md:text-[48px]">
-              The people behind the sound
+              {about.teamHeading}
             </h2>
           </AnimatedSection>
 

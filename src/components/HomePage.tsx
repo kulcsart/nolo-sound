@@ -15,11 +15,11 @@ export function HomePage({ locale = "en" }: HomePageProps) {
   return (
     <main className="flex min-h-screen flex-col overflow-x-hidden">
       <Nav locale={locale} />
-      <HeroSection />
+      <HeroSection locale={locale} />
       <AboutSection locale={locale} />
       <ArtistsSection locale={locale} />
       <TeamSection locale={locale} />
-      <ContactSection />
+      <ContactSection locale={locale} />
       <Footer />
     </main>
   );

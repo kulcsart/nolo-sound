@@ -1,11 +1,17 @@
 import Image from "next/image";
-import { hero } from "@/lib/content";
+import { getContent, type Locale } from "@/lib/content";
 import ParallaxHero from "../animations/ParallaxHero";
 import AnimatedSection from "../animations/AnimatedSection";
 import TextReveal, { RevealLine } from "../animations/TextReveal";
 import DividerReveal from "../animations/DividerReveal";
 
-export function HeroSection() {
+type HeroSectionProps = {
+  locale?: Locale;
+};
+
+export function HeroSection({ locale = "en" }: HeroSectionProps) {
+  const { hero } = getContent(locale);
+
   return (
     <ParallaxHero
       className="relative flex w-full flex-col items-center overflow-hidden"
@@ -57,24 +63,34 @@ export function HeroSection() {
 
           {/* Headline */}
           <TextReveal delay={0.4} className="flex flex-col items-center gap-1">
-            <RevealLine>
-              <h1 className="font-[family-name:var(--font-heading)] text-[length:var(--text-hero)] text-cream">
-                {hero.headline.line1}
-              </h1>
-            </RevealLine>
-            <RevealLine>
-              <div className="flex flex-wrap items-center justify-center gap-3">
-                <span className="font-[family-name:var(--font-heading)] text-[length:var(--text-hero)] font-light italic text-gold">
-                  {hero.headline.line2_italic}
-                </span>
-                <span className="font-[family-name:var(--font-heading)] text-[length:var(--text-hero)] text-cream">
-                  {hero.headline.line2_normal}
-                </span>
-                <span className="font-[family-name:var(--font-heading)] text-[length:var(--text-hero)] font-medium text-goldshimmer">
-                  {hero.headline.line2_bold}
-                </span>
-              </div>
-            </RevealLine>
+            {hero.fullHeadline ? (
+              <RevealLine>
+                <h1 className="text-center font-[family-name:var(--font-heading)] text-[length:var(--text-hero)] text-cream">
+                  {hero.fullHeadline}
+                </h1>
+              </RevealLine>
+            ) : (
+              <>
+                <RevealLine>
+                  <h1 className="font-[family-name:var(--font-heading)] text-[length:var(--text-hero)] text-cream">
+                    {hero.headline.line1}
+                  </h1>
+                </RevealLine>
+                <RevealLine>
+                  <div className="flex flex-wrap items-center justify-center gap-3">
+                    <span className="font-[family-name:var(--font-heading)] text-[length:var(--text-hero)] font-light italic text-gold">
+                      {hero.headline.line2_italic}
+                    </span>
+                    <span className="font-[family-name:var(--font-heading)] text-[length:var(--text-hero)] text-cream">
+                      {hero.headline.line2_normal}
+                    </span>
+                    <span className="font-[family-name:var(--font-heading)] text-[length:var(--text-hero)] font-medium text-goldshimmer">
+                      {hero.headline.line2_bold}
+                    </span>
+                  </div>
+                </RevealLine>
+              </>
+            )}
           </TextReveal>
 
           {/* Divider */}

@@ -1,6 +1,6 @@
 import { MapPin, Mail, Phone } from "lucide-react";
 import ContactForm from "../ContactForm";
-import { contact } from "@/lib/content";
+import { getContent, type Locale } from "@/lib/content";
 import AnimatedSection from "../animations/AnimatedSection";
 import { StaggerContainer, StaggerItem } from "../animations/StaggerChildren";
 
@@ -10,7 +10,13 @@ const iconMap = {
   Phone,
 } as const;
 
-export function ContactSection() {
+type ContactSectionProps = {
+  locale?: Locale;
+};
+
+export function ContactSection({ locale = "en" }: ContactSectionProps) {
+  const { contact } = getContent(locale);
+
   return (
     <section
       id="contact"
@@ -74,7 +80,7 @@ export function ContactSection() {
 
         {/* Form column */}
         <AnimatedSection variant="slide-left" delay={0.2} className="w-full max-w-[500px] lg:flex-1">
-          <ContactForm />
+          <ContactForm locale={locale} />
         </AnimatedSection>
       </div>
     </section>

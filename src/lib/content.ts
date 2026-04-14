@@ -13,6 +13,7 @@ export const nav = {
 
 // ─── Hero Section ─────────────────────────────────────────
 export const hero = {
+  fullHeadline: "",
   headline: {
     line1: "Building icons",
     line2_italic: "from Silence",
@@ -63,6 +64,8 @@ export const newsFeed = {
 export const about = {
   sectionLabel: "THE VISION",
   heading: "Building stars from ground zero",
+  teamLabel: "THE TEAM",
+  teamHeading: "The people behind the sound",
   paragraphs: [
     "NoLo Sound's operation is built on a deliberately small roster of artists and a high level of personalized attention. The label does not think in terms of the quantity of releases, but rather their quality: it works with only a few artists, while providing every project with complete focus and dedicated creative involvement.",
     "Every element of the workflow—from songwriting and sound design to visual presentation, including photography and music videos—is realized according to a unified concept and at a high standard. The goal is not merely to create songs, but to build complex, distinctive productions and artist brands that remain meaningful in the long term.",
@@ -216,6 +219,10 @@ export type Locale = "en" | "hu";
 
 const huAbout = {
   ...about,
+  sectionLabel: "Hitvallásunk",
+  heading: "A felfedezés a küldetésünk.",
+  teamLabel: "Rólunk",
+  teamHeading: "A hang mögött.",
   paragraphs: [
     "A NoLo Sound működésének alapja a tudatosan szűk művészkör és a kiemelt, személyre szabott figyelem. A kiadó nem a kiadványok mennyiségében, hanem azok minőségében gondolkodik: kevés előadóval dolgozik, viszont minden projekt mögé teljes fókuszt és dedikált alkotói jelenlétet biztosít.",
     "A munkafolyamat minden eleme – a dalszerzéstől a hangzás kialakításán át a vizuális megjelenésig, beleértve a fotózást és videoklipeket – egységes koncepció mentén, magas színvonalon valósul meg. A cél nem csupán dalok létrehozása, hanem komplex, karakteres produkciók és hosszú távon is értelmezhető előadói brandek felépítése.",
@@ -250,6 +257,15 @@ const huAbout = {
   ],
 } as const;
 
+const huHero = {
+  ...hero,
+  fullHeadline: "Csendből a rivaldafénybe.",
+  tagline: [
+    "Kivételes tehetségek boutique kiadója",
+    "Nemcsak dalokat írunk, hanem hagyományt is teremtünk.",
+  ],
+} as const;
+
 const huArtists = [
   {
     ...artists[0],
@@ -261,6 +277,38 @@ const huArtists = [
     ],
   },
 ] as const;
+
+const huContact = {
+  ...contact,
+  sectionLabel: "Írj nekünk",
+  heading: "Kapcsolat",
+  description:
+    "Együttműködési vagy koncertszervezési kérdésekkel fordulj hozzánk bizalommal. Budapest szívében dolgozunk.",
+  details: [
+    {
+      ...contact.details[0],
+      label: "Iroda / Stúdió",
+    },
+    {
+      ...contact.details[1],
+      label: "Email",
+    },
+    {
+      ...contact.details[2],
+      label: "Mobil",
+    },
+    {
+      ...contact.details[3],
+      label: "Telefon",
+    },
+  ],
+  formLabels: {
+    name: "Név",
+    email: "Email",
+    message: "Üzenet",
+    submit: "Üzenet küldése",
+  },
+} as const;
 
 export const content = {
   en: {
@@ -274,11 +322,11 @@ export const content = {
   },
   hu: {
     nav,
-    hero,
+    hero: huHero,
     newsFeed,
     about: huAbout,
     artists: huArtists,
-    contact,
+    contact: huContact,
     footer,
   },
 } as const;
