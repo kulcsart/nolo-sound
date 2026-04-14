@@ -1,9 +1,15 @@
 import Image from "next/image";
-import { about } from "@/lib/content";
+import { getContent, type Locale } from "@/lib/content";
 import AnimatedSection from "../animations/AnimatedSection";
 import { StaggerContainer, StaggerItem } from "../animations/StaggerChildren";
 
-export function AboutSection() {
+type AboutSectionProps = {
+  locale?: Locale;
+};
+
+export function AboutSection({ locale = "en" }: AboutSectionProps) {
+  const { about } = getContent(locale);
+
   return (
     <section
       id="about"

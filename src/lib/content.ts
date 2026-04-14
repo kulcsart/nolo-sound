@@ -91,7 +91,12 @@ export const about = {
       role: "CO-OWNER · MUSIC PRODUCER · PARTNER · LEGAL & CREATIVE",
       avatar: "/images/lan-avatar.jpg",
       bio: [
-        "Holds a Ph.D. in International and Commercial Law. Founder of bands from the 1990s, including Denise and the Beastie Girls and Cherish. Program maker and legal advisor for RTL Luxembourg; advisor at Trans Continental Records. Writer and composer of various songs and film music.",
+        "Holds a Ph.D. in International and Commercial Law.",
+        "Founder of many bands from the 1990s, such as Denise and the Beastie Girls and Cherish.",
+        "Program maker and legal advisor for RTL Luxembourg in the 1990s.",
+        "Advisor at Trans Continental Records.",
+        "As well as writer and composer of various songs and film music.",
+        "Currently co-owner of Nolo Sound (The music makers) with Csicsák Norbert.",
       ],
     },
   ],
@@ -206,3 +211,78 @@ export const footer = {
     { label: "Terms & Conditions", href: "/terms" },
   ],
 } as const;
+
+export type Locale = "en" | "hu";
+
+const huAbout = {
+  ...about,
+  paragraphs: [
+    "A NoLo Sound működésének alapja a tudatosan szűk művészkör és a kiemelt, személyre szabott figyelem. A kiadó nem a kiadványok mennyiségében, hanem azok minőségében gondolkodik: kevés előadóval dolgozik, viszont minden projekt mögé teljes fókuszt és dedikált alkotói jelenlétet biztosít.",
+    "A munkafolyamat minden eleme – a dalszerzéstől a hangzás kialakításán át a vizuális megjelenésig, beleértve a fotózást és videoklipeket – egységes koncepció mentén, magas színvonalon valósul meg. A cél nem csupán dalok létrehozása, hanem komplex, karakteres produkciók és hosszú távon is értelmezhető előadói brandek felépítése.",
+    "A NoLo Sound szemléletében kiemelt szerepet kap az önazonosság és az időtállóság. A projektek nem aktuális trendek kiszolgálására épülnek, hanem olyan egyedi hangzásvilágot képviselnek, amely természetes módon reflektál a jelen zenei környezetére, miközben hosszú távon is releváns marad.",
+  ],
+  quote: "Minőség a\nmennyiség felett.\nMinidg",
+  owners: [
+    {
+      ...about.owners[0],
+      bio: [
+        "Csicsák Norbert (Noresz) kétszeres Artisjus-díjas zeneszerző, Petőfi-díjas szövegíró, zenei producer és hangmérnök, a NoLo Sound alapító tagja. Több mint két évtizedes szakmai tapasztalattal rendelkezik a hazai popzenei és audiovizuális produkciók területén.",
+        "Fő profilja a popzene, és hosszú távú együttműködéseket alakított ki a hazai előadók széles körével, többek között Zséda, Keresztes Ildikó, Dér Heni, Paulina, Radics Gigi, Kökény Attila, Charlie, Peter Sramek, Vastag Csaba, Takács Nikolas....",
+        "Szoros szakmai kapcsolatban áll a Magneotonnal, Magyarország egyik vezető zenei kiadójával, amellyel közel egy évtizede dolgozik. Producerként, zeneszerzőként és hangmérnökként több nemzetközi projektben is részt vett.",
+        "A NoLo Sound keretében Norbert teljes körű alkotói folyamatban vesz részt: a dal megírásától a felvételeken, hangzás kialakításán, keverésen és maszterelésen át képes önállóan végig vinni a produkciót. Saját, professzionális hangstúdiójában dolgozik, ahol a világ élvonalába tartozó berendezések állnak rendelkezésre – a felvételi lánctól kezdve a prémium mikrofonokon át egészen a high-end mastering eszközökig. Ez a komplex, „end-to-end” szemlélet lehetővé teszi az egységes, karakteres hangzás kialakítását minden projektben.",
+        "Az elmúlt húsz évben több száz dal hangszerelését készítette el, amely kiemelkedő szakmai rutint és stílusbeli sokoldalúságot biztosít számára.",
+        "Televíziós produkciókban is aktív: dolgozott az X-Faktor és az Álarcos Énekes formátumokban, valamint film- és színházi projektekben, például a Pappa Pia, A Játékkészítő és az Álomutazók produkciókban. Hangmérnökként és producerként jelentős tapasztalatot szerzett a Pannónia Stúdióban, ahol élőzenekari és filmzenei felvételeken vett részt hangmérnökként.",
+        "A Király c. film (Zámbó Jimmy életéről szóló film) zenei munkájára való felkérés nagyon megtisztelő és óriási kihívás volt, de a rengeteg befektetett energia nem volt hiába, hiszen nem várt sikereket hozott a film, illetve a filmzenék fogadtatása, ezt a projektet Fonogram díjjal jutalmazták.",
+        "Norbert szakmai fejlődését számos képzés és mentorprogram segítette, többek között Sellyei Silk Tamástól, Rakonczai Viktortól és Gyulai Zsolttól tanult. A NoLo Sound keretében fókuszált művészkörrel dolgozik, ahol az egyedi hangzás és magas minőségű produkciók létrehozása áll a középpontban. Munkáját az együttműködés és az új zenei irányok formálása vezérli, a kiadó hosszú távú víziójával összhangban.",
+      ],
+    },
+    {
+      ...about.owners[1],
+      bio: [
+        "Nemzetközi és kereskedelmi jogból doktorált.",
+        "Számos zenekar alapítója az 1990-es években, mint például a Denise and the Beastie Girls és a Cherish.",
+        "Az RTL Luxembourg műsorkészítője és jogi tanácsadója az 1990-es években.",
+        "Tanácsadó a Trans Continental Recordsnál.",
+        "Valamint különböző dalok és filmzenék szerzője és zeneszerzője.",
+        "Jelenleg a Nolo Sound (The music makers) társtulajdonosa Csicsak Norbert mellett.",
+      ],
+    },
+  ],
+} as const;
+
+const huArtists = [
+  {
+    ...artists[0],
+    teaser: [
+      "Valami új…",
+      "Valami izgalmas…",
+      "Valami különleges…",
+      "Valami szenvedélyes…",
+    ],
+  },
+] as const;
+
+export const content = {
+  en: {
+    nav,
+    hero,
+    newsFeed,
+    about,
+    artists,
+    contact,
+    footer,
+  },
+  hu: {
+    nav,
+    hero,
+    newsFeed,
+    about: huAbout,
+    artists: huArtists,
+    contact,
+    footer,
+  },
+} as const;
+
+export function getContent(locale: Locale = "en") {
+  return content[locale];
+}

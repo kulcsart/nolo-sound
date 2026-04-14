@@ -1,8 +1,13 @@
-import { about } from "@/lib/content";
+import { getContent, type Locale } from "@/lib/content";
 import AnimatedSection from "@/components/animations/AnimatedSection";
 import DividerReveal from "@/components/animations/DividerReveal";
 
-export function TeamSection() {
+type TeamSectionProps = {
+  locale?: Locale;
+};
+
+export function TeamSection({ locale = "en" }: TeamSectionProps) {
+  const { about } = getContent(locale);
   const { owners } = about;
 
   return (

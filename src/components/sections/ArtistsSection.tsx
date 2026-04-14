@@ -1,8 +1,13 @@
 import Image from "next/image";
-import { artists } from "@/lib/content";
+import { getContent, type Locale } from "@/lib/content";
 import AnimatedSection from "../animations/AnimatedSection";
 
-export function ArtistsSection() {
+type ArtistsSectionProps = {
+  locale?: Locale;
+};
+
+export function ArtistsSection({ locale = "en" }: ArtistsSectionProps) {
+  const { artists } = getContent(locale);
   const artist = artists[0];
 
   return (
