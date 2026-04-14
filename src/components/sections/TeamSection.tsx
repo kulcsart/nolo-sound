@@ -24,7 +24,7 @@ export function TeamSection() {
           </AnimatedSection>
 
           {/* Owner bios */}
-          <div className="grid w-full grid-cols-1 gap-12 lg:grid-cols-2 lg:gap-4">
+          <div className="grid w-full grid-cols-1 gap-12">
             {owners.map((owner, index) => (
               <AnimatedSection
                 key={owner.name}

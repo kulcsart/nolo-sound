@@ -2,10 +2,11 @@
   "version": "0.0.1",
   "configurations": [
     {
-      "name": "nolo-dev",
+      "name": "nolo-sound",
       "runtimeExecutable": "npm",
       "runtimeArgs": ["run", "dev"],
-      "port": 3200
+      "port": 3200,
+      "autoPort": false
     }
   ]
 }

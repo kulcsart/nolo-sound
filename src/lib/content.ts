@@ -64,8 +64,8 @@ export const about = {
   sectionLabel: "THE VISION",
   heading: "Building stars from ground zero",
   paragraphs: [
-    "Nolo Sound isn't just a label; it's a prestige showroom for exceptional talent. Founded by industry veterans with over 20 years of experience—ranging from X-Factor production to major film scores—we combine deep musical heritage with a modern, transparent approach.",
-    "Backed by international investment and a world-class studio infrastructure, we focus on a select few. No mass production. Just pure, cultivated artistry.",
+    "NoLo Sound's operation is built on a deliberately small roster of artists and a high level of personalized attention. The label does not think in terms of the quantity of releases, but rather their quality: it works with only a few artists, while providing every project with complete focus and dedicated creative involvement.",
+    "Every element of the workflow—from songwriting and sound design to visual presentation, including photography and music videos—is realized according to a unified concept and at a high standard. The goal is not merely to create songs, but to build complex, distinctive productions and artist brands that remain meaningful in the long term.",
     "Within NoLo Sound's philosophy, authenticity and timelessness play a central role. The projects are not built to serve current trends, but instead represent a unique sonic world that naturally reflects today's musical landscape while remaining relevant in the long run.",
   ],
   quote: "Quality over\nquantity.\nAlways.",
@@ -75,8 +75,15 @@ export const about = {
       role: "FOUNDER · MUSIC PRODUCER · SOUND ENGINEER",
       avatar: "/images/norbi-avatar.png",
       bio: [
-        "Two-time Artisjus Award-winning composer and Petőfi Award-winning lyricist with over two decades of experience in Hungarian pop music and audiovisual productions. Long-term collaborations with Zséda, Ildikó Keresztes, Heni Dér, Radics Gigi, Attila Kökény, Charlie, Csaba Vastag, and many more.",
-        "Active in television: X-Factor and The Masked Singer. Film and theatre: Pappa Pia, The Toy Maker, Dream Travelers. His work on the film \"A Király\" (about Jimmy Zámbó's life) was awarded a Fonogram Award.",
+        "Norbert Csicsák (Noresz) is a two-time Artisjus Award-winning composer, Petőfi Award-winning lyricist, music producer, and sound engineer, as well as a founding member of NoLo Sound. He has more than two decades of professional experience in the field of Hungarian pop music and audiovisual productions.",
+        "His primary focus is pop music, and he has established long-term collaborations with a wide range of Hungarian artists, including Zséda, Ildikó Keresztes, Heni Dér, gigi Radics, Attila Kökény, Charlie, Peter Sramek, Csaba Vastag, and Nikolas Takács.",
+        "He maintains a close professional relationship with Magneoton, one of Hungary's leading music labels, with whom he has worked for nearly a decade. As a producer, composer, and sound engineer, he has also participated in several international projects.",
+        "Within NoLo Sound, Norbert is involved in the complete creative process: from songwriting through recording, sound design, mixing, and mastering, he is able to independently carry a production through from beginning to end. He works in his own professional recording studio, equipped with world-class gear—from the recording chain and premium microphones to high-end mastering equipment. This comprehensive, end-to-end approach makes it possible to create a consistent and distinctive sound for every project.",
+        "Over the past twenty years, he has arranged hundreds of songs, giving him exceptional professional expertise and stylistic versatility.",
+        "He is also active in television productions: he has worked on the Hungarian versions of X-Faktor and The Masked Singer, as well as on film and theatre projects such as Pappa Pia, The Toy Maker, and Dream Travelers.",
+        "As a sound engineer and producer, he gained significant experience at Pannónia Studio, where he participated in the creation of live orchestral and film score recordings.",
+        "Being invited to work on the music for the film \u201eA Király\u201d (about the life of Jimmy Zámbó) was both a great honor and an enormous challenge. However, the immense amount of effort invested was more than worthwhile, as the film and its soundtrack achieved unexpected success. The project was awarded a Fonogram Award.",
+        "Norbert's professional development has been supported by numerous training programs and mentorships, including guidance from Tamás Silk Sellyei, Viktor Rakonczai, and Zsolt Gyulai. Within NoLo Sound, he works with a carefully selected group of artists, focusing on the creation of unique sounds and high-quality productions. His work is driven by collaboration and the shaping of new musical directions, in line with the label's long-term vision.",
       ],
     },
     {
@@ -131,7 +138,7 @@ export const contact = {
     {
       icon: "MapPin" as const,
       label: "Office / Studio",
-      value: "Budapest, Hungary",
+      value: "1021 Budapest, Hűvösvölgyi út 64.",
       subValue: "",
     },
     {

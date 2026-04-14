@@ -47,19 +47,19 @@ export function ContactSection() {
                 {contact.details.map((detail) => {
                   const Icon = iconMap[detail.icon];
                   return (
-                    <div key={detail.label} className="flex items-center gap-4">
-                      <div className="flex h-[50px] w-[50px] items-center justify-center">
+                    <div key={detail.label} className="flex items-start gap-4">
+                      <div className="flex w-6 shrink-0 justify-center pt-[2px]">
                         <Icon className="h-5 w-5 text-gold" />
                       </div>
                       <div className="flex flex-col gap-1">
-                        <span className="font-[family-name:var(--font-body)] text-[length:var(--text-date)] font-semibold tracking-wider text-warmtan">
+                        <span className="font-[family-name:var(--font-body)] text-[12px] font-semibold uppercase tracking-wider text-sand">
                           {detail.label}
                         </span>
-                        <span className="font-[family-name:var(--font-body)] text-[length:var(--text-body)] text-warmtan">
+                        <span className="font-[family-name:var(--font-body)] text-[16px] leading-[1.6] text-ivory">
                           {detail.value}
                         </span>
                         {detail.subValue && (
-                          <span className="font-[family-name:var(--font-body)] text-[12px] text-warmtan">
+                          <span className="font-[family-name:var(--font-body)] text-[12px] leading-[1.6] text-ivory">
                             {detail.subValue}
                           </span>
                         )}
