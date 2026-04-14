@@ -306,10 +306,10 @@ const huContact = {
     },
   ],
   formLabels: {
-    name: "Név",
-    email: "Email",
-    message: "Üzenet",
-    submit: "Üzenet küldése",
+    name: "NÉV",
+    email: "EMAIL",
+    message: "ÜZENET",
+    submit: "ÜZENET KÜLDÉSE",
   },
 } as const;
 
