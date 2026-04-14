@@ -79,7 +79,7 @@ export const about = {
       avatar: "/images/norbi-avatar.png",
       bio: [
         "Norbert Csicsák (Noresz) is a two-time Artisjus Award-winning composer, Petőfi Award-winning lyricist, music producer, and sound engineer, as well as a founding member of NoLo Sound. He has more than two decades of professional experience in the field of Hungarian pop music and audiovisual productions.",
-        "His primary focus is pop music, and he has established long-term collaborations with a wide range of Hungarian artists, including Zséda, Ildikó Keresztes, Heni Dér, gigi Radics, Attila Kökény, Charlie, Peter Sramek, Csaba Vastag, and Nikolas Takács.",
+        "His primary focus is pop music, and he has established long-term collaborations with a wide range of Hungarian artists, including Zséda, Ildikó Keresztes, Gigi Radics, Attila Kökény, Charlie, Peter Sramek, Csaba Vastag, and Nikolas Takács.",
         "He maintains a close professional relationship with Magneoton, one of Hungary's leading music labels, with whom he has worked for nearly a decade. As a producer, composer, and sound engineer, he has also participated in several international projects.",
         "Within NoLo Sound, Norbert is involved in the complete creative process: from songwriting through recording, sound design, mixing, and mastering, he is able to independently carry a production through from beginning to end. He works in his own professional recording studio, equipped with world-class gear—from the recording chain and premium microphones to high-end mastering equipment. This comprehensive, end-to-end approach makes it possible to create a consistent and distinctive sound for every project.",
         "Over the past twenty years, he has arranged hundreds of songs, giving him exceptional professional expertise and stylistic versatility.",
@@ -232,6 +232,7 @@ const huAbout = {
   owners: [
     {
       ...about.owners[0],
+      role: "ALAPÍTÓ - PRODUCER - HANGMÉRNÖK",
       bio: [
         "Csicsák Norbert (Noresz) kétszeres Artisjus-díjas zeneszerző, Petőfi-díjas szövegíró, zenei producer és hangmérnök, a NoLo Sound alapító tagja. Több mint két évtizedes szakmai tapasztalattal rendelkezik a hazai popzenei és audiovizuális produkciók területén.",
         "Fő profilja a popzene, és hosszú távú együttműködéseket alakított ki a hazai előadók széles körével, többek között Zséda, Keresztes Ildikó, Dér Heni, Paulina, Radics Gigi, Kökény Attila, Charlie, Peter Sramek, Vastag Csaba, Takács Nikolas....",
@@ -245,6 +246,7 @@ const huAbout = {
     },
     {
       ...about.owners[1],
+      role: "TÁRSALAPÍTÓ · PRODUCER · SZERZŐ · JOGI TANÁCSADÓ",
       bio: [
         "Nemzetközi és kereskedelmi jogból doktorált.",
         "Számos zenekar alapítója az 1990-es években, mint például a Denise and the Beastie Girls és a Cherish.",
@@ -261,9 +263,10 @@ const huHero = {
   ...hero,
   fullHeadline: "Csendből a rivaldafénybe.",
   tagline: [
-    "Kivételes tehetségek boutique kiadója",
-    "Nemcsak dalokat írunk, hanem hagyományt is teremtünk.",
+    "KIVÉTELES TEHETSÉGEK BOUTIQUE KIADÓJA",
+    "NEMCSAK DALOKAT ÍRUNK, HANEM HAGYOMÁNYT IS TEREMTÜNK.",
   ],
+  scrollLabel: "Görgess tovább",
 } as const;
 
 const huArtists = [

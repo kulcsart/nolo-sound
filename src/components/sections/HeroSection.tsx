@@ -121,7 +121,7 @@ export function HeroSection({ locale = "en" }: HeroSectionProps) {
           <AnimatedSection variant="fade-in" delay={1.4} duration={0.8}>
             <div className="absolute bottom-[40px] left-1/2 flex -translate-x-1/2 flex-col items-center gap-2">
               <span className="font-[family-name:var(--font-body)] text-[10px] uppercase tracking-[2px] text-[#f5deb3]">
-                Scroll to explore
+                {hero.scrollLabel}
               </span>
               <div className="h-[40px] w-px bg-gradient-to-b from-[#d4a574] to-[#1d1a11]" />
             </div>
