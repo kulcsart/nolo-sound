@@ -15,7 +15,7 @@ export function ArtistsSection() {
         <AnimatedSection
           variant="slide-right"
           delay={0.1}
-          className="relative min-h-[360px] flex-1 lg:min-h-[500px]"
+          className="relative aspect-square w-full lg:w-auto lg:flex-1"
         >
           <Image
             src={artist.image}
@@ -36,11 +36,11 @@ export function ArtistsSection() {
             <h2 className="font-[family-name:var(--font-heading)] text-[40px] text-[#f5deb3] md:text-[48px]">
               {artist.name}
             </h2>
-            <div className="flex flex-col gap-4 border-l-[5px] border-[#c4a87c] py-4 pl-8 md:pl-11">
+            <div className="flex flex-col gap-4 border-l-[2px] border-[#c4a87c] py-4 pl-8 md:pl-11">
               {artist.teaser?.map((line, i) => (
                 <p
                   key={i}
-                  className="font-[family-name:var(--font-heading)] text-[24px] italic text-[#f5deb3] md:text-[28px]"
+                  className="font-[family-name:var(--font-heading)] text-[20px] italic text-[#f5deb3]"
                 >
                   {line}
                 </p>
