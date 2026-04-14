@@ -10,11 +10,13 @@ export default function ArtistBio({ artist }: ArtistBioProps) {
   return (
     <div className="flex h-full w-full flex-col justify-center gap-6 overflow-hidden bg-coffeebean p-16 max-md:p-8">
       {/* Genre tag */}
-      <div className="flex w-full">
-        <span className="rounded border border-muddywaters-20 px-2 py-1 font-[family-name:var(--font-body)] text-[length:var(--text-tag)] tracking-wider text-rosegold">
-          {artist.tag}
-        </span>
-      </div>
+      {artist.tag && (
+        <div className="flex w-full">
+          <span className="rounded border border-muddywaters-20 px-2 py-1 font-[family-name:var(--font-body)] text-[length:var(--text-tag)] tracking-wider text-rosegold">
+            {artist.tag}
+          </span>
+        </div>
+      )}
 
       {/* Name */}
       <h3 className="font-[family-name:var(--font-heading)] text-[length:var(--text-h2)] text-ivory">
@@ -22,15 +24,19 @@ export default function ArtistBio({ artist }: ArtistBioProps) {
       </h3>
 
       {/* Description */}
-      <p className="py-4 font-[family-name:var(--font-body)] text-[length:var(--text-body)] leading-[1.6] text-cream">
-        {artist.description}
-      </p>
+      {artist.description && (
+        <p className="py-4 font-[family-name:var(--font-body)] text-[length:var(--text-body)] leading-[1.6] text-cream">
+          {artist.description}
+        </p>
+      )}
 
       {/* Player */}
-      <ArtistPlayer
-        trackName={artist.track.name}
-        duration={artist.track.duration}
-      />
+      {artist.track && (
+        <ArtistPlayer
+          trackName={artist.track.name}
+          duration={artist.track.duration}
+        />
+      )}
 
       {/* Footer row: profile link + social icons */}
       <div className="flex w-full items-center justify-between py-2">
@@ -42,7 +48,7 @@ export default function ArtistBio({ artist }: ArtistBioProps) {
           <span className="arrow-icon">→</span>
         </a>
         <div className="flex items-center gap-3">
-          {artist.social.instagram && (
+          {artist.social?.instagram && (
             <a
               href={artist.social.instagram}
               aria-label={`${artist.name} Instagram`}
@@ -51,7 +57,7 @@ export default function ArtistBio({ artist }: ArtistBioProps) {
               <Instagram className="h-5 w-5" />
             </a>
           )}
-          {artist.social.facebook && (
+          {artist.social?.facebook && (
             <a
               href={artist.social.facebook}
               aria-label={`${artist.name} Facebook`}

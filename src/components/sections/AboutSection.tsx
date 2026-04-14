@@ -1,10 +1,9 @@
 import Image from "next/image";
-import OwnersRow from "../OwnersRow";
 import { about } from "@/lib/content";
 import AnimatedSection from "../animations/AnimatedSection";
 import { StaggerContainer, StaggerItem } from "../animations/StaggerChildren";
 
-export default function AboutSection() {
+export function AboutSection() {
   return (
     <section
       id="about"
@@ -47,11 +46,6 @@ export default function AboutSection() {
                 </p>
               </StaggerItem>
             ))}
-
-            {/* Owners */}
-            <StaggerItem>
-              <OwnersRow />
-            </StaggerItem>
           </StaggerContainer>
         </AnimatedSection>
 
@@ -91,3 +85,5 @@ export default function AboutSection() {
     </section>
   );
 }
+
+export default AboutSection;

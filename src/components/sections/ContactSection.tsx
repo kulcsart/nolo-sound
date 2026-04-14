@@ -10,11 +10,11 @@ const iconMap = {
   Phone,
 } as const;
 
-export default function ContactSection() {
+export function ContactSection() {
   return (
     <section
       id="contact"
-      className="w-full bg-nearblack px-6 py-[100px] md:px-16"
+      className="w-full bg-copper px-6 py-[100px] md:px-16"
     >
       <div className="mx-auto flex w-full max-w-[1240px] flex-col gap-16 lg:flex-row lg:px-16">
         {/* Info column */}
@@ -52,12 +52,17 @@ export default function ContactSection() {
                         <Icon className="h-5 w-5 text-gold" />
                       </div>
                       <div className="flex flex-col gap-1">
-                        <span className="font-[family-name:var(--font-body)] text-[length:var(--text-date)] font-semibold tracking-wider text-bronze">
+                        <span className="font-[family-name:var(--font-body)] text-[length:var(--text-date)] font-semibold tracking-wider text-warmtan">
                           {detail.label}
                         </span>
-                        <span className="font-[family-name:var(--font-body)] text-[length:var(--text-body)] text-cream">
+                        <span className="font-[family-name:var(--font-body)] text-[length:var(--text-body)] text-warmtan">
                           {detail.value}
                         </span>
+                        {detail.subValue && (
+                          <span className="font-[family-name:var(--font-body)] text-[12px] text-warmtan">
+                            {detail.subValue}
+                          </span>
+                        )}
                       </div>
                     </div>
                   );
@@ -75,3 +80,5 @@ export default function ContactSection() {
     </section>
   );
 }
+
+export default ContactSection;

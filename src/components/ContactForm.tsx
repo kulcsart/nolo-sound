@@ -7,7 +7,7 @@ export default function ContactForm() {
 
   return (
     <form
-      className="flex w-full flex-col gap-6 rounded border border-espresso bg-espresso p-10 max-md:p-6"
+      className="flex w-full flex-col gap-6 rounded border border-[#2b1810] bg-darkbrown p-10 max-md:p-6"
       onSubmit={(e) => e.preventDefault()}
     >
       {/* Name field */}

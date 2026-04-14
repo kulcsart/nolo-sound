@@ -1,25 +1,43 @@
 import Image from "next/image";
-import Nav from "./Nav";
 import { hero } from "@/lib/content";
 import ParallaxHero from "../animations/ParallaxHero";
 import AnimatedSection from "../animations/AnimatedSection";
 import TextReveal, { RevealLine } from "../animations/TextReveal";
 import DividerReveal from "../animations/DividerReveal";
 
-export default function HeroSection() {
+export function HeroSection() {
   return (
     <ParallaxHero
-      className="flex w-full flex-col items-center"
+      className="relative flex w-full flex-col items-center overflow-hidden"
       style={{
         background:
           "radial-gradient(ellipse at 47% 23%, #7a5c38 0%, #2e1f14 38%, #0c0804 88%)",
       }}
     >
       <div
-        className="flex w-full flex-col"
+        className="relative flex w-full flex-col"
         style={{ minHeight: "100dvh" }}
       >
-        <Nav />
+        {/* Front gradient overlay — right side, decorative */}
+        <div
+          className="pointer-events-none absolute right-0 top-[34px] hidden h-[541px] w-[586px] md:block"
+          aria-hidden
+        >
+          <div
+            className="mix-blend-color-dodge absolute left-0 top-[79px] h-[581px] w-[573px] rounded-full"
+            style={{
+              background:
+                "radial-gradient(ellipse at center, rgba(122, 92, 56, 0.3), transparent 70%)",
+            }}
+          />
+          <div
+            className="mix-blend-color-dodge absolute left-[147px] top-0 h-[541px] w-[440px] rounded-full"
+            style={{
+              background:
+                "radial-gradient(ellipse at center, rgba(184, 147, 90, 0.2), transparent 70%)",
+            }}
+          />
+        </div>
 
         {/* Teaser content */}
         <div className="flex flex-1 flex-col items-center justify-center gap-8 px-6 pb-16">
@@ -31,6 +49,7 @@ export default function HeroSection() {
                 alt="Nolo Sound disc logo"
                 fill
                 className="object-contain"
+                sizes="156px"
                 priority
               />
             </div>
@@ -84,16 +103,11 @@ export default function HeroSection() {
 
           {/* Scroll indicator */}
           <AnimatedSection variant="fade-in" delay={1.4} duration={0.8}>
-            <div className="mt-4 flex flex-col items-center gap-2">
-              <span className="font-[family-name:var(--font-body)] text-[length:var(--text-small)] tracking-[0.125em] text-ivory">
-                {hero.scrollLabel}
+            <div className="absolute bottom-[40px] left-1/2 flex -translate-x-1/2 flex-col items-center gap-2">
+              <span className="font-[family-name:var(--font-body)] text-[10px] uppercase tracking-[2px] text-[#f5deb3]">
+                Scroll to explore
               </span>
-              <div
-                className="h-10 w-px animate-scroll-bounce"
-                style={{
-                  background: "linear-gradient(to bottom, #d4a574, #1d1a11)",
-                }}
-              />
+              <div className="h-[40px] w-px bg-gradient-to-b from-[#d4a574] to-[#1d1a11]" />
             </div>
           </AnimatedSection>
         </div>
@@ -101,3 +115,5 @@ export default function HeroSection() {
     </ParallaxHero>
   );
 }
+
+export default HeroSection;
