@@ -1,8 +1,14 @@
 import Image from "next/image";
-import { footer } from "@/lib/content";
+import { getContent, type Locale } from "@/lib/content";
 import AnimatedSection from "../animations/AnimatedSection";
 
-export function Footer() {
+type FooterProps = {
+  locale?: Locale;
+};
+
+export function Footer({ locale = "en" }: FooterProps) {
+  const { footer } = getContent(locale);
+
   return (
     <AnimatedSection variant="fade-in" duration={0.8} as="div" viewportAmount={0.1}>
       <footer className="w-full border-t border-[#1a1a1a] bg-[#1a110a] px-6 py-[64px] md:px-16 xl:px-[120px]">

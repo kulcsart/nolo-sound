@@ -20,7 +20,7 @@ export function HomePage({ locale = "en" }: HomePageProps) {
       <ArtistsSection locale={locale} />
       <TeamSection locale={locale} />
       <ContactSection locale={locale} />
-      <Footer />
+      <Footer locale={locale} />
     </main>
   );
 }

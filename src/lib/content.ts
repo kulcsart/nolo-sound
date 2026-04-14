@@ -141,7 +141,7 @@ export const contact = {
   sectionLabel: "GET IN TOUCH",
   heading: "Contact Us",
   description:
-    "Interested in collaboration or booking? Reach out to our management team. We are based in the heart of Budapest.",
+    "Interested in collaboration or booking? Reach out to our management team.",
   details: [
     {
       icon: "MapPin" as const,
@@ -228,7 +228,7 @@ const huAbout = {
     "A munkafolyamat minden eleme – a dalszerzéstől a hangzás kialakításán át a vizuális megjelenésig, beleértve a fotózást és videoklipeket – egységes koncepció mentén, magas színvonalon valósul meg. A cél nem csupán dalok létrehozása, hanem komplex, karakteres produkciók és hosszú távon is értelmezhető előadói brandek felépítése.",
     "A NoLo Sound szemléletében kiemelt szerepet kap az önazonosság és az időtállóság. A projektek nem aktuális trendek kiszolgálására épülnek, hanem olyan egyedi hangzásvilágot képviselnek, amely természetes módon reflektál a jelen zenei környezetére, miközben hosszú távon is releváns marad.",
   ],
-  quote: "Minőség a\nmennyiség felett.\nMinidg",
+  quote: "Minőség a\nmennyiség felett.\nMindig",
   owners: [
     {
       ...about.owners[0],
@@ -286,7 +286,7 @@ const huContact = {
   sectionLabel: "Írj nekünk",
   heading: "Kapcsolat",
   description:
-    "Együttműködési vagy koncertszervezési kérdésekkel fordulj hozzánk bizalommal. Budapest szívében dolgozunk.",
+    "Együttműködési vagy koncertszervezési kérdésekkel fordulj hozzánk bizalommal.",
   details: [
     {
       ...contact.details[0],
@@ -313,6 +313,11 @@ const huContact = {
   },
 } as const;
 
+const huFooter = {
+  ...footer,
+  description: "Boutique kiadó, ahol a minőség nem alku tárgya.",
+} as const;
+
 export const content = {
   en: {
     nav,
@@ -330,7 +335,7 @@ export const content = {
     about: huAbout,
     artists: huArtists,
     contact: huContact,
-    footer,
+    footer: huFooter,
   },
 } as const;
 
