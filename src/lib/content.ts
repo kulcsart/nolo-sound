@@ -106,7 +106,19 @@ export const about = {
 } as const;
 
 // ─── Artists ──────────────────────────────────────────────
+/** External press article shown in the artist feed */
+export interface ArtistArticle {
+  title: string;
+  source: string;
+  url: string;
+  /** ISO date, e.g. "2026-09-01" */
+  date: string;
+  image?: string;
+}
+
 export interface Artist {
+  /** URL segment of the artist page and key of the stored social tokens */
+  slug: string;
   name: string;
   tag: string;
   description?: string;
@@ -116,15 +128,22 @@ export interface Artist {
     name: string;
     duration: string;
   };
+  presave?: {
+    title: string;
+    url: string;
+  };
   social?: {
     instagram?: string;
+    tiktok?: string;
     facebook?: string;
   };
+  articles?: ArtistArticle[];
 }
 
 export const artists: Artist[] = [
   {
-    name: "Alexa",
+    slug: "vakter-alexandra",
+    name: "Vakter Alexandra",
     tag: "",
     image: "/images/alexa-new.jpg",
     teaser: [
@@ -133,8 +152,31 @@ export const artists: Artist[] = [
       "Something special…",
       "Something passionate…",
     ],
+    presave: {
+      title: "Been Hiding",
+      url: "https://magneoton.lnk.to/BeenHiding",
+    },
+    social: {
+      instagram: "https://www.instagram.com/alexandra.vakter",
+      tiktok: "https://www.tiktok.com/@alexandra.vakter",
+    },
+    articles: [],
   },
 ];
+
+export const artistPage = {
+  presaveLabel: "PRE-SAVE",
+  openFeed: "View feed",
+  feedLabel: "FEED",
+  feedHeading: "Latest from",
+  empty: "New posts are coming soon.",
+  sourceLabels: {
+    instagram: "Instagram",
+    tiktok: "TikTok",
+    article: "Article",
+  },
+  backHome: "Back to home",
+} as const;
 
 // ─── Contact ─────────────────────────────────────────────
 export const contact = {
@@ -269,7 +311,7 @@ const huHero = {
   scrollLabel: "Görgess tovább",
 } as const;
 
-const huArtists = [
+const huArtists: Artist[] = [
   {
     ...artists[0],
     teaser: [
@@ -279,7 +321,21 @@ const huArtists = [
       "Valami szenvedélyes…",
     ],
   },
-] as const;
+];
+
+const huArtistPage = {
+  ...artistPage,
+  openFeed: "Hírfolyam",
+  feedLabel: "HÍRFOLYAM",
+  feedHeading: "A legfrissebb hírek:",
+  empty: "Hamarosan érkeznek az új bejegyzések.",
+  sourceLabels: {
+    instagram: "Instagram",
+    tiktok: "TikTok",
+    article: "Cikk",
+  },
+  backHome: "Vissza a főoldalra",
+} as const;
 
 const huContact = {
   ...contact,
@@ -325,6 +381,7 @@ export const content = {
     newsFeed,
     about,
     artists,
+    artistPage,
     contact,
     footer,
   },
@@ -334,6 +391,7 @@ export const content = {
     newsFeed,
     about: huAbout,
     artists: huArtists,
+    artistPage: huArtistPage,
     contact: huContact,
     footer: huFooter,
   },
