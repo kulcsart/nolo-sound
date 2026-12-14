@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { Images, Music } from "lucide-react";
 import { getContent, type Artist, type Locale } from "@/lib/content";
 import AnimatedSection from "./animations/AnimatedSection";
 
@@ -68,13 +69,18 @@ export function ArtistCard({ artist, locale, href }: ArtistCardProps) {
                 href={presave.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className={goldButton}
+                className={`${buttonBase} btn-gold-glow bg-gold text-nearblack hover:bg-goldshimmer`}
               >
+                <Music size={16} aria-hidden />
                 {artistPage.presaveLabel} · {presave.title.toUpperCase()}
               </a>
             ))}
             {artist.gallery && artist.gallery.length > 0 && (
-              <Link href={`${artistHref(artist, locale)}/gallery`} className={goldButton}>
+              <Link
+                href={`${artistHref(artist, locale)}/gallery`}
+                className={`${buttonBase} border border-gold text-gold hover:bg-gold/10`}
+              >
+                <Images size={16} aria-hidden />
                 {artistPage.photosButton}
               </Link>
             )}
@@ -96,8 +102,8 @@ export function ArtistCard({ artist, locale, href }: ArtistCardProps) {
   );
 }
 
-const goldButton =
-  "btn-gold-glow rounded-sm bg-gold px-6 py-3 font-[family-name:var(--font-body)] text-[length:var(--text-date)] font-semibold tracking-wider text-nearblack hover:bg-goldshimmer";
+const buttonBase =
+  "inline-flex items-center gap-2 rounded-sm px-6 py-3 font-[family-name:var(--font-body)] text-[length:var(--text-date)] font-semibold tracking-wider transition-colors";
 
 export function artistHref(artist: Artist, locale: Locale) {
   return `${locale === "hu" ? "/hu" : ""}/artists/${artist.slug}`;
