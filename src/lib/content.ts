@@ -138,6 +138,14 @@ export interface Artist {
     facebook?: string;
   };
   articles?: ArtistArticle[];
+  /** Photo gallery on the artist page; width/height keep each photo's own shape */
+  gallery?: ArtistPhoto[];
+}
+
+export interface ArtistPhoto {
+  src: string;
+  width: number;
+  height: number;
 }
 
 export const artists: Artist[] = [
@@ -161,6 +169,18 @@ export const artists: Artist[] = [
       tiktok: "https://www.tiktok.com/@alexandra.vakter",
     },
     articles: [],
+    gallery: [
+      { src: "/images/alexandra/alexandra-01.jpg", width: 1368, height: 2000 },
+      { src: "/images/alexandra/alexandra-02.jpg", width: 1418, height: 2000 },
+      { src: "/images/alexandra/alexandra-03.jpg", width: 1333, height: 2000 },
+      { src: "/images/alexandra/alexandra-04.jpg", width: 1427, height: 2000 },
+      { src: "/images/alexandra/alexandra-05.jpg", width: 1361, height: 2000 },
+      { src: "/images/alexandra/alexandra-06.jpg", width: 1301, height: 2000 },
+      { src: "/images/alexandra/alexandra-07.jpg", width: 1412, height: 1030 },
+      { src: "/images/alexandra/alexandra-08.jpg", width: 1404, height: 2000 },
+      { src: "/images/alexandra/alexandra-09.jpg", width: 1333, height: 2000 },
+      { src: "/images/alexandra/alexandra-10.jpg", width: 1408, height: 2000 },
+    ],
   },
 ];
 
@@ -170,6 +190,12 @@ export const artistPage = {
   feedLabel: "FEED",
   feedHeading: "Latest from",
   empty: "New posts are coming soon.",
+  galleryLabel: "GALLERY",
+  galleryHeading: "Photos",
+  photoAlt: "Photo of",
+  close: "Close",
+  previous: "Previous photo",
+  next: "Next photo",
   sourceLabels: {
     instagram: "Instagram",
     tiktok: "TikTok",
@@ -329,6 +355,12 @@ const huArtistPage = {
   feedLabel: "HÍRFOLYAM",
   feedHeading: "A legfrissebb hírek:",
   empty: "Hamarosan érkeznek az új bejegyzések.",
+  galleryLabel: "GALÉRIA",
+  galleryHeading: "Fotók",
+  photoAlt: "Fotó:",
+  close: "Bezárás",
+  previous: "Előző fotó",
+  next: "Következő fotó",
   sourceLabels: {
     instagram: "Instagram",
     tiktok: "TikTok",

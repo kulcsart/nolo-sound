@@ -3,6 +3,7 @@ import Link from "next/link";
 import { getContent, type Locale } from "@/lib/content";
 import { getArtistFeed } from "@/lib/social";
 import { ArtistCard } from "./ArtistCard";
+import { ArtistGallery } from "./ArtistGallery";
 import { FeedCard } from "./FeedCard";
 import { Nav } from "./sections/Nav";
 import { Footer } from "./sections/Footer";
@@ -72,6 +73,28 @@ export async function ArtistPage({ slug, locale }: ArtistPageProps) {
             <p className="font-[family-name:var(--font-heading)] text-[20px] italic text-sand">
               {artistPage.empty}
             </p>
+          )}
+
+          {artist.gallery && artist.gallery.length > 0 && (
+            <div className="mt-10 flex flex-col gap-10">
+              <header className="flex flex-col gap-3">
+                <span className="font-[family-name:var(--font-body)] text-[length:var(--text-label)] font-semibold tracking-[0.2em] text-warmtan">
+                  {artistPage.galleryLabel}
+                </span>
+                <h2 className="font-[family-name:var(--font-heading)] text-[length:var(--text-h2)] text-sand">
+                  {artistPage.galleryHeading}
+                </h2>
+              </header>
+              <ArtistGallery
+                photos={artist.gallery}
+                alt={`${artistPage.photoAlt} ${artist.name}`}
+                labels={{
+                  close: artistPage.close,
+                  previous: artistPage.previous,
+                  next: artistPage.next,
+                }}
+              />
+            </div>
           )}
 
           <Link
