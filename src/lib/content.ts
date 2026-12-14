@@ -128,10 +128,11 @@ export interface Artist {
     name: string;
     duration: string;
   };
-  presave?: {
+  /** Pre-save buttons on the artist card, in this order */
+  presaves?: {
     title: string;
     url: string;
-  };
+  }[];
   social?: {
     instagram?: string;
     tiktok?: string;
@@ -160,10 +161,10 @@ export const artists: Artist[] = [
       "Something special…",
       "Something passionate…",
     ],
-    presave: {
-      title: "Been Hiding",
-      url: "https://magneoton.lnk.to/BeenHiding",
-    },
+    presaves: [
+      { title: "Been Hiding", url: "https://magneoton.lnk.to/BeenHiding" },
+      { title: "Hazudj még", url: "https://magneoton.lnk.to/Hazudjmeg" },
+    ],
     social: {
       instagram: "https://www.instagram.com/alexandra.vakter",
       tiktok: "https://www.tiktok.com/@alexandra.vakter",
@@ -190,6 +191,7 @@ export const artistPage = {
   feedLabel: "FEED",
   feedHeading: "Latest from",
   empty: "New posts are coming soon.",
+  photosButton: "PHOTOS",
   galleryLabel: "GALLERY",
   galleryHeading: "Photos",
   photoAlt: "Photo of",
@@ -202,6 +204,7 @@ export const artistPage = {
     article: "Article",
   },
   backHome: "Back to home",
+  backToArtist: "Back to the artist page",
 } as const;
 
 // ─── Contact ─────────────────────────────────────────────
@@ -355,6 +358,7 @@ const huArtistPage = {
   feedLabel: "HÍRFOLYAM",
   feedHeading: "A legfrissebb hírek:",
   empty: "Hamarosan érkeznek az új bejegyzések.",
+  photosButton: "FOTÓK",
   galleryLabel: "GALÉRIA",
   galleryHeading: "Fotók",
   photoAlt: "Fotó:",
@@ -367,6 +371,7 @@ const huArtistPage = {
     article: "Cikk",
   },
   backHome: "Vissza a főoldalra",
+  backToArtist: "Vissza az előadó oldalára",
 } as const;
 
 const huContact = {

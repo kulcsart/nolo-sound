@@ -62,15 +62,21 @@ export function ArtistCard({ artist, locale, href }: ArtistCardProps) {
           </div>
 
           <div className="flex flex-wrap items-center gap-6">
-            {artist.presave && (
+            {artist.presaves?.map((presave) => (
               <a
-                href={artist.presave.url}
+                key={presave.url}
+                href={presave.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn-gold-glow rounded-sm bg-gold px-6 py-3 font-[family-name:var(--font-body)] text-[length:var(--text-date)] font-semibold tracking-wider text-nearblack hover:bg-goldshimmer"
+                className={goldButton}
               >
-                {artistPage.presaveLabel} · {artist.presave.title.toUpperCase()}
+                {artistPage.presaveLabel} · {presave.title.toUpperCase()}
               </a>
+            ))}
+            {artist.gallery && artist.gallery.length > 0 && (
+              <Link href={`${artistHref(artist, locale)}/gallery`} className={goldButton}>
+                {artistPage.photosButton}
+              </Link>
             )}
             {href && (
               <Link
@@ -89,6 +95,9 @@ export function ArtistCard({ artist, locale, href }: ArtistCardProps) {
     </div>
   );
 }
+
+const goldButton =
+  "btn-gold-glow rounded-sm bg-gold px-6 py-3 font-[family-name:var(--font-body)] text-[length:var(--text-date)] font-semibold tracking-wider text-nearblack hover:bg-goldshimmer";
 
 export function artistHref(artist: Artist, locale: Locale) {
   return `${locale === "hu" ? "/hu" : ""}/artists/${artist.slug}`;

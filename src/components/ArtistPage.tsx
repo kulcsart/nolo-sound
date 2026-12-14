@@ -3,7 +3,6 @@ import Link from "next/link";
 import { getContent, type Locale } from "@/lib/content";
 import { getArtistFeed } from "@/lib/social";
 import { ArtistCard } from "./ArtistCard";
-import { ArtistPhotos } from "./ArtistPhotos";
 import { FeedCard } from "./FeedCard";
 import { Nav } from "./sections/Nav";
 import { Footer } from "./sections/Footer";
@@ -74,10 +73,6 @@ export async function ArtistPage({ slug, locale }: ArtistPageProps) {
               {artistPage.empty}
             </p>
           )}
-
-          <div className="mt-10">
-            <ArtistPhotos artist={artist} locale={locale} />
-          </div>
 
           <Link
             href={locale === "hu" ? "/hu" : "/"}
